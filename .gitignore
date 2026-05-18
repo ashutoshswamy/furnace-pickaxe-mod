@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+
+# Forge/Minecraft run data
+run/
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+out/
+bin/
+.kotlin
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs and crash dumps
+*.log
+*.log.gz
+hs_err_pid*
+replay_pid*
+
+# Generated archives and temp files
+*.jar
+*.zip
+*.tmp

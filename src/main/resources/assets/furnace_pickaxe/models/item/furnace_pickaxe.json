@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "furnace_pickaxe:item/furnace_pickaxe"
+  }
+}
